@@ -78,7 +78,7 @@ Listing of all columns in each table.
 ```{r}
 #| echo: false
 #| column: page
-# eval: false
+# eval: false 
 
 pubdata::ls(COLLECTION) %>%
   grepv("^raw_", ., invert = TRUE) %>%

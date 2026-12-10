@@ -22,28 +22,250 @@ All numeric columns are integers, but largest payroll values do not fit into R's
 
 Which columns overlap across datasets?
 
+
+
+
+# Inventory of all CBP files
+
+Scrape the file listing of each year's folder. The result is cached in the pubdata cache folder, so it is not committed. Delete the cached file to refresh it.
+
+```{r}
+library(rvest)
+
+inv_path <- file.path(Sys.getenv("PUBDATA_CACHE_DIR"), "cbp", "inventory.csv")
+
+list_year <- function(y) {
+  dir_url <- stringr::str_glue("https://www2.census.gov/programs-surveys/cbp/datasets/{y}/")
+  hrefs <- tryCatch(
+    read_html(dir_url) |> html_elements("a") |> html_attr("href"),
+    error = \(e) {
+      logger::log_warn("could not list {dir_url}")
+      character()
+    }
+  )
+  tibble(year = y, file = basename(hrefs)) |>
+    filter(str_detect(file, "(?i)\\.(zip|txt|csv)$")) |>
+    mutate(url = str_c(dir_url, file))
+}
+
+if (file.exists(inv_path)) {
+  inventory <- read_csv(inv_path, show_col_types = FALSE)
+} else {
+  inventory <- map(1986:2023, \(y) {
+    Sys.sleep(0.5)
+    list_year(y)
+  }) |> list_rbind()
+  dir.create(dirname(inv_path), showWarnings = FALSE, recursive = TRUE)
+  write_csv(inventory, inv_path)
+}
+
+count(inventory, year) |> print(n = Inf)
+```
+The table above shows how many data files Cenus has in each year's folder.
+
+1986 - 19912 have 3 files each which fits the pattern of US, state and county this fits the geographies
+
+## File name templates
+
+Replace the digits in each file name with `{n}`, so that the same kind of file across years collapses into one template. The first and last year show where each kind of file exists.
+
+```{r}
+inventory <- inventory |>
+  mutate(template = file |> str_to_lower() |> str_replace_all("\\d+", "{n}"))
+
+templates <- inventory |>
+  group_by(template) |>
+  summarise(first = min(year), last = max(year), n_years = n(), .groups = "drop") |>
+  arrange(first, template)
+
+print(templates, n = Inf)
+```
+
+## Geography codes and keys
+
+Fill in the lookup from the templates printed above. This is where the key naming decisions are made. Add one row per template you want as a dataset, and leave out record layouts and reference files.
+
+```{r}
+geo_lookup <- tribble(
+  ~template,              ~geo,
+  "cbp{n}us.txt",         "us",
+  "cbp{n}us.zip",         "us",
+  "cbp{n}st.zip",         "st",
+  "cbp{n}co.zip",         "co",
+  "cbp{n}msa.zip",        "msa",
+  "zbp{n}totals.zip",     "zip_totals",
+  "zbp{n}detail.zip",     "zip_detail",
+  "cbp{n}prs.txt",        "pr_st",
+  "cbp{n}prc.zip",        "pr_co",
+  "cbp{n}pr_ia_st.zip",   "pr_ia_st",
+  "cbp{n}pr_ia_co.zip",   "pr_ia_co",
+  "cbp{n}cd.zip",         "cd",
+  "cbp{n}csa.zip",        "csa"
+)
+
+# files that have no geography code yet
+inventory |> anti_join(geo_lookup, by = "template") |> count(template)
+
+keys <- inventory |>
+  inner_join(geo_lookup, by = "template") |>
+  transmute(year, geo,
+            raw = str_c("raw_", year, "_", geo),
+            tbl = str_c(year, "_", geo))
+
+# two files that map to the same key would be a naming collision
+keys |> count(raw) |> filter(n > 1)
+templates |> left_join(geo_lookup, by = "template") |> relocate(geo) |> print(n = Inf)
+
+all_keys <- sort(c(keys$raw, keys$tbl))
+length(all_keys) 
+print(all_keys)
+```
+
+```{r}
+library(tidyverse)
+
+# 1. start clean, so no old objects can be reused
+rm(list = intersect(c("geo_lookup", "keys", "all_keys", "templates"), ls()))
+
+# 2. load the scraped inventory (saved by the scraping chunk)
+inv_path <- file.path(Sys.getenv("PUBDATA_CACHE_DIR"), "cbp", "inventory.csv")
+inventory <- read_csv(inv_path, show_col_types = FALSE) |>
+  mutate(template = file |> str_to_lower() |> str_replace_all("\\d+", "{n}"))
+
+# 3. file kinds, with first and last year
+templates <- inventory |>
+  group_by(template) |>
+  summarise(first = min(year), last = max(year), n_years = n(), .groups = "drop") |>
+  arrange(first, template)
+
+# 4. geography codes: one row per template (13 rows)
+geo_lookup <- tribble(
+  ~template,              ~geo,
+  "cbp{n}us.txt",         "us",
+  "cbp{n}us.zip",         "us",
+  "cbp{n}st.zip",         "st",
+  "cbp{n}co.zip",         "co",
+  "cbp{n}msa.zip",        "msa",
+  "zbp{n}totals.zip",     "zbptot",
+  "zbp{n}detail.zip",     "zbp",
+  "cbp{n}prs.txt",        "prs",
+  "cbp{n}prc.zip",        "prc",
+  "cbp{n}pr_ia_st.zip",   "prs",
+  "cbp{n}pr_ia_co.zip",   "prc",
+  "cbp{n}cd.zip",         "cd",
+  "cbp{n}csa.zip",        "csa"
+)
+
+# 5. checks before building keys
+nrow(inventory)                                   # want 268
+nrow(templates)                                   # want 13
+nrow(geo_lookup)                                  # want 13
+templates |> left_join(geo_lookup, by = "template") |>
+  relocate(geo) |> print(n = Inf)                 # no NA in geo
+inventory |> anti_join(geo_lookup, by = "template") |> count(template)   # want 0 rows
+
+# 6. build the keys
+keys <- inventory |>
+  inner_join(geo_lookup, by = "template") |>
+  transmute(year, geo,
+            raw = str_c("raw_", year, "_", geo),
+            tbl = str_c(year, "_", geo))
+
+nrow(keys)                                        # want 268
+keys |> count(raw) |> filter(n > 1)               # collisions, want 0 rows
+
+# 7. the sorted list
+all_keys <- sort(c(keys$raw, keys$tbl))
+length(all_keys)                                  # want 536
+print(all_keys)
+```
+```yaml
+Keep the indentation in mind.Alternative for str_glue_data. 
+
+
+  raw_2012_st:
+    desc: CBP 2012 state file
+    type: raw
+    path: raw/2012/cbp2012_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12st.zip
+
+  raw_2012_co:
+    desc: CBP 2012 county file
+    type: raw
+    path: raw/2012/cbp2012_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12co.zip
+```
+
+
 ```{r}
 
-columns <- ls("cbp") |>
-  grepv("raw", x = _) |>
-  set_names() |>
-  map(\(k) {
-    cols <- get("cbp", k) |>
-      read_csv(n_max = 1) |>
-      names()
-    x <- data.frame(column = cols)
-    x[[k]] <- TRUE
-    x
-  }) |>
-  reduce(\(x, y) full_join(x, y, by = "column"))
+nes_keys <- tibble(year = 2012:2021, geo = "nes") |>
+  mutate(raw = str_c("raw_", year, "_", geo),
+         tbl = str_c(year, "_", geo))
 
-columns
+all_keys <- sort(c(keys$raw, keys$tbl, nes_keys$raw, nes_keys$tbl))
+length(all_keys) # want 556
+all_keys
 
-columns %>%
-  filter(raw_2012_us & raw_2012_st & raw_2012_co) %>%
-  pull(column)
+```
 
 
+
+
+
+Make the description ---construct instead of scraping. or grab from
+
+
+```{r}
+geo_names <- c(
+  us = "U.S.", st = "state", co = "county",
+  msa = "metropolitan statistical area",
+  zbp = "ZIP code detail", zbptot = "ZIP code totals",
+  prc = "Puerto Rico county", prs = "Puerto Rico state",
+  cd = "congressional district", csa = "combined statistical area",
+  nes = "combined CBP and nonemployer statistics"
+)
+
+geo_names
+```
+
+```{r}
+
+existing <- c("raw_2012_us", "raw_2012_st", "raw_2012_co")
+#This tells us the exiting year files for the three geographies 
+
+raw_entries <- inventory |>
+  inner_join(geo_lookup, by = "template") |>
+  filter(geo %in% c("us", "st", "co")) |>
+  mutate(
+    ext  = tools::file_ext(file),
+    key  = str_c("raw_", year, "_", geo),
+    desc = str_c("CBP ", year, " ", unname(geo_names[geo]), " file"),
+    path = str_c("raw/", year, "/cbp", year, "_", geo, ".", ext)
+  ) |> #Constructing the path instead of scraping
+  filter(!key %in% existing) |>
+  arrange(year, geo)
+
+nrow(raw_entries)
+table(raw_entries$ext)   # want txt 22, zip 89
+
+
+```
+
+```{r}
+nrow(raw_entries)      # want 111
+
+yaml_text <- str_c(
+  "  ", raw_entries$key, ":\n",
+  "    desc: ", raw_entries$desc, "\n",
+  "    type: raw\n",
+  "    path: ", raw_entries$path, "\n",
+  "    url: ", raw_entries$url, "\n"
+)
+
+cat(yaml_text[1:2], sep = "\n")
+grepl("^  raw_", yaml_text[1])  
+print(yaml_text[1])
 
 ```
 
