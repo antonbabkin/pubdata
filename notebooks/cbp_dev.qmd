@@ -368,4 +368,170 @@ table_entries <- function(years, geo, blocks) {
 ```
 
 
+# Column names by year and geography
+
+Question: how do the columns in the US, state and county files change from 1986 to 2023?
+
+## All raw files in one table
+
+One row per raw file, in the order year, then geography. This is the table the next sections loop over.
+
+```{r}
+geo_order <- c("us", "st", "co", "msa", "zbp", "zbptot", "prc", "prs", "cd", "csa", "nes")
+
+raw_all <- bind_rows(
+  inventory   |> inner_join(geo_lookup, by = "template") |> select(year, geo, url),
+  nes_entries |> select(year, geo, url)
+) |>
+  mutate(
+    ext   = tools::file_ext(url),
+    key   = str_c("raw_", year, "_", geo),
+    label = unname(geo_names[geo]),
+    label = case_when(
+      geo == "prc" & year >= 2008 ~ "Puerto Rico and Island Areas county",
+      geo == "prs" & year >= 2008 ~ "Puerto Rico and Island Areas state",
+      TRUE                        ~ label),
+    desc  = if_else(geo == "nes",
+                    str_c("CBP and NES combined report ", year),
+                    str_c("CBP ", year, " ", label, " file")),
+    path  = str_c("raw/", year, "/cbp", year, "_", geo, ".", ext)
+  ) |>
+  arrange(year, match(geo, geo_order))
+
+nrow(raw_all)   # want 278
+```
+
+## Read the headers
+
+Read only the header line of each US, state and county file (114 files). Names are lowercased, so the uppercase 2015 header does not look like a different set of columns. `possibly()` returns `NA` instead of stopping if a file cannot be read.
+
+```{r}
+hdr_cols <- function(k) {
+  f <- get("cbp", k)   # a raw key returns the file path, downloading it if needed
+  names(readr::read_csv(f, n_max = 0, show_col_types = FALSE,
+                        name_repair = "minimal"))
+}
+
+# the wrapper only quiets the DEBUG log for this call; remove it if logs still print
+cols_long <- logger::with_log_threshold({
+  raw_all |>
+    filter(geo %in% c("us", "st", "co")) |>
+    select(year, geo, key) |>
+    mutate(column = map(key, possibly(hdr_cols, otherwise = NA_character_))) |>
+    unnest(column) |>
+    mutate(column = str_to_lower(column)) |>
+    select(year, geo, key, column)   # one row per column name per file
+}, threshold = logger::WARN)
+```
+
+Checks: no file failed, and the number of columns in each file.
+
+```{r}
+nrow(cols_long)                                       # 5827
+cols_long |> filter(is.na(column)) |> distinct(key)   # want 0 rows
+anyDuplicated(cols_long[c("key", "column")])          # want 0
+
+cols_long |> count(geo, year) |> print(n = 120)
+```
+
+Column counts change in 2007, 2008, 2010, 2018 and 2020 only (county 23 → 26 → 25 → 23, state 53 → 83 → 84 → 74 → 73, US 52 → 82 → 83 → 73). A constant count can still hide a rename, so the next section lists the actual names.
+
+## What changes each year
+
+Compare each year's column names with the previous year's, for each geography, and keep only the years where something changed.
+
+```{r}
+yrs <- sort(unique(cols_long$year))
+
+changes <- map(c("us", "st", "co"), \(g) {
+  d <- filter(cols_long, geo == g)
+  map(yrs[-1], \(y) {
+    prev <- d$column[d$year == y - 1]
+    cur  <- d$column[d$year == y]
+    tibble(geo = g, year = y,
+           added   = paste(setdiff(cur, prev), collapse = ", "),
+           removed = paste(setdiff(prev, cur), collapse = ", "))
+  }) |> list_rbind()
+}) |> list_rbind() |>
+  filter(added != "" | removed != "")
+
+print(changes, n = 50, width = Inf)
+```
+
+The same table with one column name per row, counted per event. Following these counts from the first year reproduces every file's column count above.
+
+```{r}
+changes_long <- changes |>
+  pivot_longer(c(added, removed), names_to = "change", values_to = "column") |>
+  separate_longer_delim(column, delim = ", ") |>
+  filter(column != "")
+
+changes_long |> count(geo, year, change) |> print(n = 80)
+
+# the 10 columns removed in 2018 from US and state files
+changes_long |>
+  filter(change == "removed", year == 2018, geo == "us") |>
+  pull(column)
+```
+
+Six changes explain everything:
+
+1. 1998: `sic` renamed to `naics` (all three geographies).
+2. 2007: noise flags added (`emp_nf`, `qp1_nf`, `ap_nf`; US and state also get 27 flags for the size classes).
+3. 2008 (US) and 2010 (state): `lfo` added. County never has it.
+4. 2017: size class `1_4` renamed to `<5` (8 names in US and state, `n<5` only in county).
+5. 2018: `empflag` dropped (all three); US and state also lose the nine `f` columns.
+6. 2020: `censtate` dropped (state and county); county also loses `cencty`.
+
+## Column grid
+
+One row per geography and column name, one column per year. `x` means the column is in that year's file. Use `View(cols_wide)` in the Console to scroll it.
+
+```{r}
+cols_wide <- cols_long |>
+  distinct(geo, year, column) |>
+  mutate(present = TRUE) |>
+  pivot_wider(names_from = year, values_from = present, values_fill = FALSE) |>
+  arrange(geo, column)
+
+cols_wide |>
+  filter(geo == "co") |>
+  mutate(across(-c(geo, column), \(x) if_else(x, "x", "."))) |>
+  print(n = Inf, width = Inf)
+```
+
+## Core columns
+
+A core column is in the header of every US, state and county file, 1986–2023 (114 files).
+
+```{r}
+n_total <- n_distinct(cols_long$key)   # 114
+
+col_summary <- cols_long |>
+  group_by(column) |>
+  summarise(
+    n_files = n(),
+    n_geo   = n_distinct(geo),
+    geos    = paste(sort(unique(geo)), collapse = ","),
+    first   = min(year),
+    last    = max(year)
+  ) |>
+  arrange(desc(n_files), column)
+
+nrow(col_summary)                              # distinct names ever used
+sum(col_summary$n_files) == nrow(cols_long)    # want TRUE
+
+core <- col_summary |> filter(n_files == n_total)
+core
+```
+
+Columns that are in all three geographies but not in every year. These are the renames, additions and removals from the six changes above.
+
+```{r}
+col_summary |>
+  filter(n_geo == 3, n_files < n_total) |>
+  print(n = Inf)
+```
+
+
 
