@@ -527,6 +527,973 @@ schema:
 
 data:
 
+
+  raw_1986_us:
+    desc: CBP 1986 U.S. file
+    type: raw
+    path: raw/1986/cbp1986_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86us.txt
+
+  raw_1986_st:
+    desc: CBP 1986 state file
+    type: raw
+    path: raw/1986/cbp1986_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86st.zip
+
+  raw_1986_co:
+    desc: CBP 1986 county file
+    type: raw
+    path: raw/1986/cbp1986_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86co.zip
+
+  raw_1987_us:
+    desc: CBP 1987 U.S. file
+    type: raw
+    path: raw/1987/cbp1987_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87us.txt
+
+  raw_1987_st:
+    desc: CBP 1987 state file
+    type: raw
+    path: raw/1987/cbp1987_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87st.zip
+
+  raw_1987_co:
+    desc: CBP 1987 county file
+    type: raw
+    path: raw/1987/cbp1987_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87co.zip
+
+  raw_1988_us:
+    desc: CBP 1988 U.S. file
+    type: raw
+    path: raw/1988/cbp1988_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88us.txt
+
+  raw_1988_st:
+    desc: CBP 1988 state file
+    type: raw
+    path: raw/1988/cbp1988_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88st.zip
+
+  raw_1988_co:
+    desc: CBP 1988 county file
+    type: raw
+    path: raw/1988/cbp1988_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88co.zip
+
+  raw_1989_us:
+    desc: CBP 1989 U.S. file
+    type: raw
+    path: raw/1989/cbp1989_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89us.txt
+
+  raw_1989_st:
+    desc: CBP 1989 state file
+    type: raw
+    path: raw/1989/cbp1989_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89st.zip
+
+  raw_1989_co:
+    desc: CBP 1989 county file
+    type: raw
+    path: raw/1989/cbp1989_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89co.zip
+
+  raw_1990_us:
+    desc: CBP 1990 U.S. file
+    type: raw
+    path: raw/1990/cbp1990_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90us.txt
+
+  raw_1990_st:
+    desc: CBP 1990 state file
+    type: raw
+    path: raw/1990/cbp1990_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90st.zip
+
+  raw_1990_co:
+    desc: CBP 1990 county file
+    type: raw
+    path: raw/1990/cbp1990_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90co.zip
+
+  raw_1991_us:
+    desc: CBP 1991 U.S. file
+    type: raw
+    path: raw/1991/cbp1991_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91us.txt
+
+  raw_1991_st:
+    desc: CBP 1991 state file
+    type: raw
+    path: raw/1991/cbp1991_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91st.zip
+
+  raw_1991_co:
+    desc: CBP 1991 county file
+    type: raw
+    path: raw/1991/cbp1991_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91co.zip
+
+  raw_1992_us:
+    desc: CBP 1992 U.S. file
+    type: raw
+    path: raw/1992/cbp1992_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92us.txt
+
+  raw_1992_st:
+    desc: CBP 1992 state file
+    type: raw
+    path: raw/1992/cbp1992_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92st.zip
+
+  raw_1992_co:
+    desc: CBP 1992 county file
+    type: raw
+    path: raw/1992/cbp1992_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92co.zip
+
+  raw_1993_us:
+    desc: CBP 1993 U.S. file
+    type: raw
+    path: raw/1993/cbp1993_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93us.txt
+
+  raw_1993_st:
+    desc: CBP 1993 state file
+    type: raw
+    path: raw/1993/cbp1993_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93st.zip
+
+  raw_1993_co:
+    desc: CBP 1993 county file
+    type: raw
+    path: raw/1993/cbp1993_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93co.zip
+
+  raw_1993_msa:
+    desc: CBP 1993 metropolitan statistical area file
+    type: raw
+    path: raw/1993/cbp1993_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93msa.zip
+
+  raw_1994_us:
+    desc: CBP 1994 U.S. file
+    type: raw
+    path: raw/1994/cbp1994_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94us.txt
+
+  raw_1994_st:
+    desc: CBP 1994 state file
+    type: raw
+    path: raw/1994/cbp1994_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94st.zip
+
+  raw_1994_co:
+    desc: CBP 1994 county file
+    type: raw
+    path: raw/1994/cbp1994_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94co.zip
+
+  raw_1994_msa:
+    desc: CBP 1994 metropolitan statistical area file
+    type: raw
+    path: raw/1994/cbp1994_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94msa.zip
+
+  raw_1994_zbp:
+    desc: CBP 1994 ZIP code detail file
+    type: raw
+    path: raw/1994/cbp1994_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/zbp94detail.zip
+
+  raw_1994_zbptot:
+    desc: CBP 1994 ZIP code totals file
+    type: raw
+    path: raw/1994/cbp1994_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/zbp94totals.zip
+
+  raw_1995_us:
+    desc: CBP 1995 U.S. file
+    type: raw
+    path: raw/1995/cbp1995_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95us.txt
+
+  raw_1995_st:
+    desc: CBP 1995 state file
+    type: raw
+    path: raw/1995/cbp1995_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95st.zip
+
+  raw_1995_co:
+    desc: CBP 1995 county file
+    type: raw
+    path: raw/1995/cbp1995_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95co.zip
+
+  raw_1995_msa:
+    desc: CBP 1995 metropolitan statistical area file
+    type: raw
+    path: raw/1995/cbp1995_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95msa.zip
+
+  raw_1995_zbp:
+    desc: CBP 1995 ZIP code detail file
+    type: raw
+    path: raw/1995/cbp1995_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/zbp95detail.zip
+
+  raw_1995_zbptot:
+    desc: CBP 1995 ZIP code totals file
+    type: raw
+    path: raw/1995/cbp1995_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/zbp95totals.zip
+
+  raw_1996_us:
+    desc: CBP 1996 U.S. file
+    type: raw
+    path: raw/1996/cbp1996_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96us.txt
+
+  raw_1996_st:
+    desc: CBP 1996 state file
+    type: raw
+    path: raw/1996/cbp1996_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96st.zip
+
+  raw_1996_co:
+    desc: CBP 1996 county file
+    type: raw
+    path: raw/1996/cbp1996_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96co.zip
+
+  raw_1996_msa:
+    desc: CBP 1996 metropolitan statistical area file
+    type: raw
+    path: raw/1996/cbp1996_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96msa.zip
+
+  raw_1996_zbp:
+    desc: CBP 1996 ZIP code detail file
+    type: raw
+    path: raw/1996/cbp1996_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/zbp96detail.zip
+
+  raw_1996_zbptot:
+    desc: CBP 1996 ZIP code totals file
+    type: raw
+    path: raw/1996/cbp1996_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/zbp96totals.zip
+
+  raw_1997_us:
+    desc: CBP 1997 U.S. file
+    type: raw
+    path: raw/1997/cbp1997_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97us.txt
+
+  raw_1997_st:
+    desc: CBP 1997 state file
+    type: raw
+    path: raw/1997/cbp1997_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97st.zip
+
+  raw_1997_co:
+    desc: CBP 1997 county file
+    type: raw
+    path: raw/1997/cbp1997_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97co.zip
+
+  raw_1997_msa:
+    desc: CBP 1997 metropolitan statistical area file
+    type: raw
+    path: raw/1997/cbp1997_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97msa.zip
+
+  raw_1997_zbp:
+    desc: CBP 1997 ZIP code detail file
+    type: raw
+    path: raw/1997/cbp1997_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/zbp97detail.zip
+
+  raw_1997_zbptot:
+    desc: CBP 1997 ZIP code totals file
+    type: raw
+    path: raw/1997/cbp1997_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/zbp97totals.zip
+
+  raw_1998_us:
+    desc: CBP 1998 U.S. file
+    type: raw
+    path: raw/1998/cbp1998_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98us.txt
+
+  raw_1998_st:
+    desc: CBP 1998 state file
+    type: raw
+    path: raw/1998/cbp1998_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98st.zip
+
+  raw_1998_co:
+    desc: CBP 1998 county file
+    type: raw
+    path: raw/1998/cbp1998_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98co.zip
+
+  raw_1998_msa:
+    desc: CBP 1998 metropolitan statistical area file
+    type: raw
+    path: raw/1998/cbp1998_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98msa.zip
+
+  raw_1998_zbp:
+    desc: CBP 1998 ZIP code detail file
+    type: raw
+    path: raw/1998/cbp1998_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/zbp98detail.zip
+
+  raw_1998_zbptot:
+    desc: CBP 1998 ZIP code totals file
+    type: raw
+    path: raw/1998/cbp1998_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/zbp98totals.zip
+
+  raw_1998_prc:
+    desc: CBP 1998 Puerto Rico county file
+    type: raw
+    path: raw/1998/cbp1998_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98prc.zip
+
+  raw_1998_prs:
+    desc: CBP 1998 Puerto Rico state file
+    type: raw
+    path: raw/1998/cbp1998_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98prs.txt
+
+  raw_1999_us:
+    desc: CBP 1999 U.S. file
+    type: raw
+    path: raw/1999/cbp1999_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99us.txt
+
+  raw_1999_st:
+    desc: CBP 1999 state file
+    type: raw
+    path: raw/1999/cbp1999_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99st.zip
+
+  raw_1999_co:
+    desc: CBP 1999 county file
+    type: raw
+    path: raw/1999/cbp1999_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99co.zip
+
+  raw_1999_msa:
+    desc: CBP 1999 metropolitan statistical area file
+    type: raw
+    path: raw/1999/cbp1999_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99msa.zip
+
+  raw_1999_zbp:
+    desc: CBP 1999 ZIP code detail file
+    type: raw
+    path: raw/1999/cbp1999_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/zbp99detail.zip
+
+  raw_1999_zbptot:
+    desc: CBP 1999 ZIP code totals file
+    type: raw
+    path: raw/1999/cbp1999_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/zbp99totals.zip
+
+  raw_1999_prc:
+    desc: CBP 1999 Puerto Rico county file
+    type: raw
+    path: raw/1999/cbp1999_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99prc.zip
+
+  raw_1999_prs:
+    desc: CBP 1999 Puerto Rico state file
+    type: raw
+    path: raw/1999/cbp1999_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99prs.txt
+
+  raw_2000_us:
+    desc: CBP 2000 U.S. file
+    type: raw
+    path: raw/2000/cbp2000_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00us.txt
+
+  raw_2000_st:
+    desc: CBP 2000 state file
+    type: raw
+    path: raw/2000/cbp2000_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00st.zip
+
+  raw_2000_co:
+    desc: CBP 2000 county file
+    type: raw
+    path: raw/2000/cbp2000_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00co.zip
+
+  raw_2000_msa:
+    desc: CBP 2000 metropolitan statistical area file
+    type: raw
+    path: raw/2000/cbp2000_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00msa.zip
+
+  raw_2000_zbp:
+    desc: CBP 2000 ZIP code detail file
+    type: raw
+    path: raw/2000/cbp2000_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/zbp00detail.zip
+
+  raw_2000_zbptot:
+    desc: CBP 2000 ZIP code totals file
+    type: raw
+    path: raw/2000/cbp2000_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/zbp00totals.zip
+
+  raw_2000_prc:
+    desc: CBP 2000 Puerto Rico county file
+    type: raw
+    path: raw/2000/cbp2000_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00prc.zip
+
+  raw_2000_prs:
+    desc: CBP 2000 Puerto Rico state file
+    type: raw
+    path: raw/2000/cbp2000_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00prs.txt
+
+  raw_2001_us:
+    desc: CBP 2001 U.S. file
+    type: raw
+    path: raw/2001/cbp2001_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01us.txt
+
+  raw_2001_st:
+    desc: CBP 2001 state file
+    type: raw
+    path: raw/2001/cbp2001_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01st.zip
+
+  raw_2001_co:
+    desc: CBP 2001 county file
+    type: raw
+    path: raw/2001/cbp2001_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01co.zip
+
+  raw_2001_msa:
+    desc: CBP 2001 metropolitan statistical area file
+    type: raw
+    path: raw/2001/cbp2001_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01msa.zip
+
+  raw_2001_zbp:
+    desc: CBP 2001 ZIP code detail file
+    type: raw
+    path: raw/2001/cbp2001_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/zbp01detail.zip
+
+  raw_2001_zbptot:
+    desc: CBP 2001 ZIP code totals file
+    type: raw
+    path: raw/2001/cbp2001_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/zbp01totals.zip
+
+  raw_2001_prc:
+    desc: CBP 2001 Puerto Rico county file
+    type: raw
+    path: raw/2001/cbp2001_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01prc.zip
+
+  raw_2001_prs:
+    desc: CBP 2001 Puerto Rico state file
+    type: raw
+    path: raw/2001/cbp2001_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01prs.txt
+
+  raw_2002_us:
+    desc: CBP 2002 U.S. file
+    type: raw
+    path: raw/2002/cbp2002_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02us.txt
+
+  raw_2002_st:
+    desc: CBP 2002 state file
+    type: raw
+    path: raw/2002/cbp2002_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02st.zip
+
+  raw_2002_co:
+    desc: CBP 2002 county file
+    type: raw
+    path: raw/2002/cbp2002_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02co.zip
+
+  raw_2002_msa:
+    desc: CBP 2002 metropolitan statistical area file
+    type: raw
+    path: raw/2002/cbp2002_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02msa.zip
+
+  raw_2002_zbp:
+    desc: CBP 2002 ZIP code detail file
+    type: raw
+    path: raw/2002/cbp2002_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/zbp02detail.zip
+
+  raw_2002_zbptot:
+    desc: CBP 2002 ZIP code totals file
+    type: raw
+    path: raw/2002/cbp2002_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/zbp02totals.zip
+
+  raw_2002_prc:
+    desc: CBP 2002 Puerto Rico county file
+    type: raw
+    path: raw/2002/cbp2002_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02prc.zip
+
+  raw_2002_prs:
+    desc: CBP 2002 Puerto Rico state file
+    type: raw
+    path: raw/2002/cbp2002_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02prs.txt
+
+  raw_2003_us:
+    desc: CBP 2003 U.S. file
+    type: raw
+    path: raw/2003/cbp2003_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03us.txt
+
+  raw_2003_st:
+    desc: CBP 2003 state file
+    type: raw
+    path: raw/2003/cbp2003_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03st.zip
+
+  raw_2003_co:
+    desc: CBP 2003 county file
+    type: raw
+    path: raw/2003/cbp2003_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03co.zip
+
+  raw_2003_msa:
+    desc: CBP 2003 metropolitan statistical area file
+    type: raw
+    path: raw/2003/cbp2003_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03msa.zip
+
+  raw_2003_zbp:
+    desc: CBP 2003 ZIP code detail file
+    type: raw
+    path: raw/2003/cbp2003_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/zbp03detail.zip
+
+  raw_2003_zbptot:
+    desc: CBP 2003 ZIP code totals file
+    type: raw
+    path: raw/2003/cbp2003_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/zbp03totals.zip
+
+  raw_2003_prc:
+    desc: CBP 2003 Puerto Rico county file
+    type: raw
+    path: raw/2003/cbp2003_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03prc.zip
+
+  raw_2003_prs:
+    desc: CBP 2003 Puerto Rico state file
+    type: raw
+    path: raw/2003/cbp2003_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03prs.txt
+
+  raw_2004_us:
+    desc: CBP 2004 U.S. file
+    type: raw
+    path: raw/2004/cbp2004_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04us.txt
+
+  raw_2004_st:
+    desc: CBP 2004 state file
+    type: raw
+    path: raw/2004/cbp2004_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04st.zip
+
+  raw_2004_co:
+    desc: CBP 2004 county file
+    type: raw
+    path: raw/2004/cbp2004_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04co.zip
+
+  raw_2004_msa:
+    desc: CBP 2004 metropolitan statistical area file
+    type: raw
+    path: raw/2004/cbp2004_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04msa.zip
+
+  raw_2004_zbp:
+    desc: CBP 2004 ZIP code detail file
+    type: raw
+    path: raw/2004/cbp2004_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/zbp04detail.zip
+
+  raw_2004_zbptot:
+    desc: CBP 2004 ZIP code totals file
+    type: raw
+    path: raw/2004/cbp2004_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/zbp04totals.zip
+
+  raw_2004_prc:
+    desc: CBP 2004 Puerto Rico county file
+    type: raw
+    path: raw/2004/cbp2004_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04prc.zip
+
+  raw_2004_prs:
+    desc: CBP 2004 Puerto Rico state file
+    type: raw
+    path: raw/2004/cbp2004_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04prs.txt
+
+  raw_2005_us:
+    desc: CBP 2005 U.S. file
+    type: raw
+    path: raw/2005/cbp2005_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05us.txt
+
+  raw_2005_st:
+    desc: CBP 2005 state file
+    type: raw
+    path: raw/2005/cbp2005_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05st.zip
+
+  raw_2005_co:
+    desc: CBP 2005 county file
+    type: raw
+    path: raw/2005/cbp2005_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05co.zip
+
+  raw_2005_msa:
+    desc: CBP 2005 metropolitan statistical area file
+    type: raw
+    path: raw/2005/cbp2005_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05msa.zip
+
+  raw_2005_zbp:
+    desc: CBP 2005 ZIP code detail file
+    type: raw
+    path: raw/2005/cbp2005_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/zbp05detail.zip
+
+  raw_2005_zbptot:
+    desc: CBP 2005 ZIP code totals file
+    type: raw
+    path: raw/2005/cbp2005_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/zbp05totals.zip
+
+  raw_2005_prc:
+    desc: CBP 2005 Puerto Rico county file
+    type: raw
+    path: raw/2005/cbp2005_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05prc.zip
+
+  raw_2005_prs:
+    desc: CBP 2005 Puerto Rico state file
+    type: raw
+    path: raw/2005/cbp2005_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05prs.txt
+
+  raw_2006_us:
+    desc: CBP 2006 U.S. file
+    type: raw
+    path: raw/2006/cbp2006_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06us.txt
+
+  raw_2006_st:
+    desc: CBP 2006 state file
+    type: raw
+    path: raw/2006/cbp2006_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06st.zip
+
+  raw_2006_co:
+    desc: CBP 2006 county file
+    type: raw
+    path: raw/2006/cbp2006_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06co.zip
+
+  raw_2006_msa:
+    desc: CBP 2006 metropolitan statistical area file
+    type: raw
+    path: raw/2006/cbp2006_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06msa.zip
+
+  raw_2006_zbp:
+    desc: CBP 2006 ZIP code detail file
+    type: raw
+    path: raw/2006/cbp2006_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/zbp06detail.zip
+
+  raw_2006_zbptot:
+    desc: CBP 2006 ZIP code totals file
+    type: raw
+    path: raw/2006/cbp2006_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/zbp06totals.zip
+
+  raw_2006_prc:
+    desc: CBP 2006 Puerto Rico county file
+    type: raw
+    path: raw/2006/cbp2006_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06prc.zip
+
+  raw_2006_prs:
+    desc: CBP 2006 Puerto Rico state file
+    type: raw
+    path: raw/2006/cbp2006_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06prs.txt
+
+  raw_2007_us:
+    desc: CBP 2007 U.S. file
+    type: raw
+    path: raw/2007/cbp2007_us.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07us.txt
+
+  raw_2007_st:
+    desc: CBP 2007 state file
+    type: raw
+    path: raw/2007/cbp2007_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07st.zip
+
+  raw_2007_co:
+    desc: CBP 2007 county file
+    type: raw
+    path: raw/2007/cbp2007_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07co.zip
+
+  raw_2007_msa:
+    desc: CBP 2007 metropolitan statistical area file
+    type: raw
+    path: raw/2007/cbp2007_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07msa.zip
+
+  raw_2007_zbp:
+    desc: CBP 2007 ZIP code detail file
+    type: raw
+    path: raw/2007/cbp2007_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/zbp07detail.zip
+
+  raw_2007_zbptot:
+    desc: CBP 2007 ZIP code totals file
+    type: raw
+    path: raw/2007/cbp2007_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/zbp07totals.zip
+
+  raw_2007_prc:
+    desc: CBP 2007 Puerto Rico county file
+    type: raw
+    path: raw/2007/cbp2007_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07prc.zip
+
+  raw_2007_prs:
+    desc: CBP 2007 Puerto Rico state file
+    type: raw
+    path: raw/2007/cbp2007_prs.txt
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07prs.txt
+
+  raw_2008_us:
+    desc: CBP 2008 U.S. file
+    type: raw
+    path: raw/2008/cbp2008_us.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08us.zip
+
+  raw_2008_st:
+    desc: CBP 2008 state file
+    type: raw
+    path: raw/2008/cbp2008_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08st.zip
+
+  raw_2008_co:
+    desc: CBP 2008 county file
+    type: raw
+    path: raw/2008/cbp2008_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08co.zip
+
+  raw_2008_msa:
+    desc: CBP 2008 metropolitan statistical area file
+    type: raw
+    path: raw/2008/cbp2008_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08msa.zip
+
+  raw_2008_zbp:
+    desc: CBP 2008 ZIP code detail file
+    type: raw
+    path: raw/2008/cbp2008_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/zbp08detail.zip
+
+  raw_2008_zbptot:
+    desc: CBP 2008 ZIP code totals file
+    type: raw
+    path: raw/2008/cbp2008_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/zbp08totals.zip
+
+  raw_2008_prc:
+    desc: CBP 2008 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2008/cbp2008_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08pr_ia_co.zip
+
+  raw_2008_prs:
+    desc: CBP 2008 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2008/cbp2008_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08pr_ia_st.zip
+
+  raw_2009_us:
+    desc: CBP 2009 U.S. file
+    type: raw
+    path: raw/2009/cbp2009_us.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09us.zip
+
+  raw_2009_st:
+    desc: CBP 2009 state file
+    type: raw
+    path: raw/2009/cbp2009_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09st.zip
+
+  raw_2009_co:
+    desc: CBP 2009 county file
+    type: raw
+    path: raw/2009/cbp2009_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09co.zip
+
+  raw_2009_msa:
+    desc: CBP 2009 metropolitan statistical area file
+    type: raw
+    path: raw/2009/cbp2009_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09msa.zip
+
+  raw_2009_zbp:
+    desc: CBP 2009 ZIP code detail file
+    type: raw
+    path: raw/2009/cbp2009_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/zbp09detail.zip
+
+  raw_2009_zbptot:
+    desc: CBP 2009 ZIP code totals file
+    type: raw
+    path: raw/2009/cbp2009_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/zbp09totals.zip
+
+  raw_2009_prc:
+    desc: CBP 2009 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2009/cbp2009_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09pr_ia_co.zip
+
+  raw_2009_prs:
+    desc: CBP 2009 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2009/cbp2009_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09pr_ia_st.zip
+
+  raw_2010_us:
+    desc: CBP 2010 U.S. file
+    type: raw
+    path: raw/2010/cbp2010_us.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10us.zip
+
+  raw_2010_st:
+    desc: CBP 2010 state file
+    type: raw
+    path: raw/2010/cbp2010_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10st.zip
+
+  raw_2010_co:
+    desc: CBP 2010 county file
+    type: raw
+    path: raw/2010/cbp2010_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10co.zip
+
+  raw_2010_msa:
+    desc: CBP 2010 metropolitan statistical area file
+    type: raw
+    path: raw/2010/cbp2010_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10msa.zip
+
+  raw_2010_zbp:
+    desc: CBP 2010 ZIP code detail file
+    type: raw
+    path: raw/2010/cbp2010_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/zbp10detail.zip
+
+  raw_2010_zbptot:
+    desc: CBP 2010 ZIP code totals file
+    type: raw
+    path: raw/2010/cbp2010_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/zbp10totals.zip
+
+  raw_2010_prc:
+    desc: CBP 2010 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2010/cbp2010_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10pr_ia_co.zip
+
+  raw_2010_prs:
+    desc: CBP 2010 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2010/cbp2010_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10pr_ia_st.zip
+
+  raw_2011_us:
+    desc: CBP 2011 U.S. file
+    type: raw
+    path: raw/2011/cbp2011_us.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11us.zip
+
+  raw_2011_st:
+    desc: CBP 2011 state file
+    type: raw
+    path: raw/2011/cbp2011_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11st.zip
+
+  raw_2011_co:
+    desc: CBP 2011 county file
+    type: raw
+    path: raw/2011/cbp2011_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11co.zip
+
+  raw_2011_msa:
+    desc: CBP 2011 metropolitan statistical area file
+    type: raw
+    path: raw/2011/cbp2011_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11msa.zip
+
+  raw_2011_zbp:
+    desc: CBP 2011 ZIP code detail file
+    type: raw
+    path: raw/2011/cbp2011_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/zbp11detail.zip
+
+  raw_2011_zbptot:
+    desc: CBP 2011 ZIP code totals file
+    type: raw
+    path: raw/2011/cbp2011_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/zbp11totals.zip
+
+  raw_2011_prc:
+    desc: CBP 2011 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2011/cbp2011_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11pr_ia_co.zip
+
+  raw_2011_prs:
+    desc: CBP 2011 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2011/cbp2011_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11pr_ia_st.zip
+
   raw_2012_us:
     desc: CBP 2012 U.S. file
     type: raw
@@ -545,485 +1512,41 @@ data:
     path: raw/2012/cbp2012_co.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12co.zip
 
-  raw_1986_co:
-    desc: CBP 1986 county file
+  raw_2012_msa:
+    desc: CBP 2012 metropolitan statistical area file
     type: raw
-    path: raw/1986/cbp1986_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86co.zip
+    path: raw/2012/cbp2012_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12msa.zip
 
-  raw_1986_st:
-    desc: CBP 1986 state file
+  raw_2012_zbp:
+    desc: CBP 2012 ZIP code detail file
     type: raw
-    path: raw/1986/cbp1986_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86st.zip
+    path: raw/2012/cbp2012_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/zbp12detail.zip
 
-  raw_1986_us:
-    desc: CBP 1986 U.S. file
+  raw_2012_zbptot:
+    desc: CBP 2012 ZIP code totals file
     type: raw
-    path: raw/1986/cbp1986_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1986/cbp86us.txt
+    path: raw/2012/cbp2012_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/zbp12totals.zip
 
-  raw_1987_co:
-    desc: CBP 1987 county file
+  raw_2012_prc:
+    desc: CBP 2012 Puerto Rico and Island Areas county file
     type: raw
-    path: raw/1987/cbp1987_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87co.zip
+    path: raw/2012/cbp2012_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12pr_ia_co.zip
 
-  raw_1987_st:
-    desc: CBP 1987 state file
+  raw_2012_prs:
+    desc: CBP 2012 Puerto Rico and Island Areas state file
     type: raw
-    path: raw/1987/cbp1987_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87st.zip
+    path: raw/2012/cbp2012_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2012/cbp12pr_ia_st.zip
 
-  raw_1987_us:
-    desc: CBP 1987 U.S. file
+  raw_2012_nes:
+    desc: CBP and NES combined report 2012
     type: raw
-    path: raw/1987/cbp1987_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1987/cbp87us.txt
-
-  raw_1988_co:
-    desc: CBP 1988 county file
-    type: raw
-    path: raw/1988/cbp1988_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88co.zip
-
-  raw_1988_st:
-    desc: CBP 1988 state file
-    type: raw
-    path: raw/1988/cbp1988_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88st.zip
-
-  raw_1988_us:
-    desc: CBP 1988 U.S. file
-    type: raw
-    path: raw/1988/cbp1988_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1988/cbp88us.txt
-
-  raw_1989_co:
-    desc: CBP 1989 county file
-    type: raw
-    path: raw/1989/cbp1989_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89co.zip
-
-  raw_1989_st:
-    desc: CBP 1989 state file
-    type: raw
-    path: raw/1989/cbp1989_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89st.zip
-
-  raw_1989_us:
-    desc: CBP 1989 U.S. file
-    type: raw
-    path: raw/1989/cbp1989_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1989/cbp89us.txt
-
-  raw_1990_co:
-    desc: CBP 1990 county file
-    type: raw
-    path: raw/1990/cbp1990_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90co.zip
-
-  raw_1990_st:
-    desc: CBP 1990 state file
-    type: raw
-    path: raw/1990/cbp1990_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90st.zip
-
-  raw_1990_us:
-    desc: CBP 1990 U.S. file
-    type: raw
-    path: raw/1990/cbp1990_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1990/cbp90us.txt
-
-  raw_1991_co:
-    desc: CBP 1991 county file
-    type: raw
-    path: raw/1991/cbp1991_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91co.zip
-
-  raw_1991_st:
-    desc: CBP 1991 state file
-    type: raw
-    path: raw/1991/cbp1991_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91st.zip
-
-  raw_1991_us:
-    desc: CBP 1991 U.S. file
-    type: raw
-    path: raw/1991/cbp1991_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1991/cbp91us.txt
-
-  raw_1992_co:
-    desc: CBP 1992 county file
-    type: raw
-    path: raw/1992/cbp1992_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92co.zip
-
-  raw_1992_st:
-    desc: CBP 1992 state file
-    type: raw
-    path: raw/1992/cbp1992_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92st.zip
-
-  raw_1992_us:
-    desc: CBP 1992 U.S. file
-    type: raw
-    path: raw/1992/cbp1992_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1992/cbp92us.txt
-
-  raw_1993_co:
-    desc: CBP 1993 county file
-    type: raw
-    path: raw/1993/cbp1993_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93co.zip
-
-  raw_1993_st:
-    desc: CBP 1993 state file
-    type: raw
-    path: raw/1993/cbp1993_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93st.zip
-
-  raw_1993_us:
-    desc: CBP 1993 U.S. file
-    type: raw
-    path: raw/1993/cbp1993_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1993/cbp93us.txt
-
-  raw_1994_co:
-    desc: CBP 1994 county file
-    type: raw
-    path: raw/1994/cbp1994_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94co.zip
-
-  raw_1994_st:
-    desc: CBP 1994 state file
-    type: raw
-    path: raw/1994/cbp1994_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94st.zip
-
-  raw_1994_us:
-    desc: CBP 1994 U.S. file
-    type: raw
-    path: raw/1994/cbp1994_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1994/cbp94us.txt
-
-  raw_1995_co:
-    desc: CBP 1995 county file
-    type: raw
-    path: raw/1995/cbp1995_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95co.zip
-
-  raw_1995_st:
-    desc: CBP 1995 state file
-    type: raw
-    path: raw/1995/cbp1995_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95st.zip
-
-  raw_1995_us:
-    desc: CBP 1995 U.S. file
-    type: raw
-    path: raw/1995/cbp1995_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1995/cbp95us.txt
-
-  raw_1996_co:
-    desc: CBP 1996 county file
-    type: raw
-    path: raw/1996/cbp1996_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96co.zip
-
-  raw_1996_st:
-    desc: CBP 1996 state file
-    type: raw
-    path: raw/1996/cbp1996_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96st.zip
-
-  raw_1996_us:
-    desc: CBP 1996 U.S. file
-    type: raw
-    path: raw/1996/cbp1996_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1996/cbp96us.txt
-
-  raw_1997_co:
-    desc: CBP 1997 county file
-    type: raw
-    path: raw/1997/cbp1997_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97co.zip
-
-  raw_1997_st:
-    desc: CBP 1997 state file
-    type: raw
-    path: raw/1997/cbp1997_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97st.zip
-
-  raw_1997_us:
-    desc: CBP 1997 U.S. file
-    type: raw
-    path: raw/1997/cbp1997_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1997/cbp97us.txt
-
-  raw_1998_co:
-    desc: CBP 1998 county file
-    type: raw
-    path: raw/1998/cbp1998_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98co.zip
-
-  raw_1998_st:
-    desc: CBP 1998 state file
-    type: raw
-    path: raw/1998/cbp1998_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98st.zip
-
-  raw_1998_us:
-    desc: CBP 1998 U.S. file
-    type: raw
-    path: raw/1998/cbp1998_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1998/cbp98us.txt
-
-  raw_1999_co:
-    desc: CBP 1999 county file
-    type: raw
-    path: raw/1999/cbp1999_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99co.zip
-
-  raw_1999_st:
-    desc: CBP 1999 state file
-    type: raw
-    path: raw/1999/cbp1999_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99st.zip
-
-  raw_1999_us:
-    desc: CBP 1999 U.S. file
-    type: raw
-    path: raw/1999/cbp1999_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/1999/cbp99us.txt
-
-  raw_2000_co:
-    desc: CBP 2000 county file
-    type: raw
-    path: raw/2000/cbp2000_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00co.zip
-
-  raw_2000_st:
-    desc: CBP 2000 state file
-    type: raw
-    path: raw/2000/cbp2000_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00st.zip
-
-  raw_2000_us:
-    desc: CBP 2000 U.S. file
-    type: raw
-    path: raw/2000/cbp2000_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2000/cbp00us.txt
-
-  raw_2001_co:
-    desc: CBP 2001 county file
-    type: raw
-    path: raw/2001/cbp2001_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01co.zip
-
-  raw_2001_st:
-    desc: CBP 2001 state file
-    type: raw
-    path: raw/2001/cbp2001_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01st.zip
-
-  raw_2001_us:
-    desc: CBP 2001 U.S. file
-    type: raw
-    path: raw/2001/cbp2001_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2001/cbp01us.txt
-
-  raw_2002_co:
-    desc: CBP 2002 county file
-    type: raw
-    path: raw/2002/cbp2002_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02co.zip
-
-  raw_2002_st:
-    desc: CBP 2002 state file
-    type: raw
-    path: raw/2002/cbp2002_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02st.zip
-
-  raw_2002_us:
-    desc: CBP 2002 U.S. file
-    type: raw
-    path: raw/2002/cbp2002_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2002/cbp02us.txt
-
-  raw_2003_co:
-    desc: CBP 2003 county file
-    type: raw
-    path: raw/2003/cbp2003_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03co.zip
-
-  raw_2003_st:
-    desc: CBP 2003 state file
-    type: raw
-    path: raw/2003/cbp2003_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03st.zip
-
-  raw_2003_us:
-    desc: CBP 2003 U.S. file
-    type: raw
-    path: raw/2003/cbp2003_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2003/cbp03us.txt
-
-  raw_2004_co:
-    desc: CBP 2004 county file
-    type: raw
-    path: raw/2004/cbp2004_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04co.zip
-
-  raw_2004_st:
-    desc: CBP 2004 state file
-    type: raw
-    path: raw/2004/cbp2004_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04st.zip
-
-  raw_2004_us:
-    desc: CBP 2004 U.S. file
-    type: raw
-    path: raw/2004/cbp2004_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2004/cbp04us.txt
-
-  raw_2005_co:
-    desc: CBP 2005 county file
-    type: raw
-    path: raw/2005/cbp2005_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05co.zip
-
-  raw_2005_st:
-    desc: CBP 2005 state file
-    type: raw
-    path: raw/2005/cbp2005_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05st.zip
-
-  raw_2005_us:
-    desc: CBP 2005 U.S. file
-    type: raw
-    path: raw/2005/cbp2005_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2005/cbp05us.txt
-
-  raw_2006_co:
-    desc: CBP 2006 county file
-    type: raw
-    path: raw/2006/cbp2006_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06co.zip
-
-  raw_2006_st:
-    desc: CBP 2006 state file
-    type: raw
-    path: raw/2006/cbp2006_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06st.zip
-
-  raw_2006_us:
-    desc: CBP 2006 U.S. file
-    type: raw
-    path: raw/2006/cbp2006_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2006/cbp06us.txt
-
-  raw_2007_co:
-    desc: CBP 2007 county file
-    type: raw
-    path: raw/2007/cbp2007_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07co.zip
-
-  raw_2007_st:
-    desc: CBP 2007 state file
-    type: raw
-    path: raw/2007/cbp2007_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07st.zip
-
-  raw_2007_us:
-    desc: CBP 2007 U.S. file
-    type: raw
-    path: raw/2007/cbp2007_us.txt
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2007/cbp07us.txt
-
-  raw_2008_co:
-    desc: CBP 2008 county file
-    type: raw
-    path: raw/2008/cbp2008_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08co.zip
-
-  raw_2008_st:
-    desc: CBP 2008 state file
-    type: raw
-    path: raw/2008/cbp2008_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08st.zip
-
-  raw_2008_us:
-    desc: CBP 2008 U.S. file
-    type: raw
-    path: raw/2008/cbp2008_us.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2008/cbp08us.zip
-
-  raw_2009_co:
-    desc: CBP 2009 county file
-    type: raw
-    path: raw/2009/cbp2009_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09co.zip
-
-  raw_2009_st:
-    desc: CBP 2009 state file
-    type: raw
-    path: raw/2009/cbp2009_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09st.zip
-
-  raw_2009_us:
-    desc: CBP 2009 U.S. file
-    type: raw
-    path: raw/2009/cbp2009_us.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2009/cbp09us.zip
-
-  raw_2010_co:
-    desc: CBP 2010 county file
-    type: raw
-    path: raw/2010/cbp2010_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10co.zip
-
-  raw_2010_st:
-    desc: CBP 2010 state file
-    type: raw
-    path: raw/2010/cbp2010_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10st.zip
-
-  raw_2010_us:
-    desc: CBP 2010 U.S. file
-    type: raw
-    path: raw/2010/cbp2010_us.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2010/cbp10us.zip
-
-  raw_2011_co:
-    desc: CBP 2011 county file
-    type: raw
-    path: raw/2011/cbp2011_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11co.zip
-
-  raw_2011_st:
-    desc: CBP 2011 state file
-    type: raw
-    path: raw/2011/cbp2011_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11st.zip
-
-  raw_2011_us:
-    desc: CBP 2011 U.S. file
-    type: raw
-    path: raw/2011/cbp2011_us.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2011/cbp11us.zip
-
-  raw_2013_co:
-    desc: CBP 2013 county file
-    type: raw
-    path: raw/2013/cbp2013_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13co.zip
-
-  raw_2013_st:
-    desc: CBP 2013 state file
-    type: raw
-    path: raw/2013/cbp2013_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13st.zip
+    path: raw/2012/cbp2012_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2012/historical-datasets/combine12_txt.zip
 
   raw_2013_us:
     desc: CBP 2013 U.S. file
@@ -1031,17 +1554,59 @@ data:
     path: raw/2013/cbp2013_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13us.zip
 
-  raw_2014_co:
-    desc: CBP 2014 county file
+  raw_2013_st:
+    desc: CBP 2013 state file
     type: raw
-    path: raw/2014/cbp2014_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14co.zip
+    path: raw/2013/cbp2013_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13st.zip
 
-  raw_2014_st:
-    desc: CBP 2014 state file
+  raw_2013_co:
+    desc: CBP 2013 county file
     type: raw
-    path: raw/2014/cbp2014_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14st.zip
+    path: raw/2013/cbp2013_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13co.zip
+
+  raw_2013_msa:
+    desc: CBP 2013 metropolitan statistical area file
+    type: raw
+    path: raw/2013/cbp2013_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13msa.zip
+
+  raw_2013_zbp:
+    desc: CBP 2013 ZIP code detail file
+    type: raw
+    path: raw/2013/cbp2013_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/zbp13detail.zip
+
+  raw_2013_zbptot:
+    desc: CBP 2013 ZIP code totals file
+    type: raw
+    path: raw/2013/cbp2013_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/zbp13totals.zip
+
+  raw_2013_prc:
+    desc: CBP 2013 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2013/cbp2013_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13pr_ia_co.zip
+
+  raw_2013_prs:
+    desc: CBP 2013 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2013/cbp2013_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13pr_ia_st.zip
+
+  raw_2013_cd:
+    desc: CBP 2013 congressional district file
+    type: raw
+    path: raw/2013/cbp2013_cd.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2013/cbp13cd.zip
+
+  raw_2013_nes:
+    desc: CBP and NES combined report 2013
+    type: raw
+    path: raw/2013/cbp2013_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2013/historical-datasets/combine13_txt.zip
 
   raw_2014_us:
     desc: CBP 2014 U.S. file
@@ -1049,17 +1614,59 @@ data:
     path: raw/2014/cbp2014_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14us.zip
 
-  raw_2015_co:
-    desc: CBP 2015 county file
+  raw_2014_st:
+    desc: CBP 2014 state file
     type: raw
-    path: raw/2015/cbp2015_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15co.zip
+    path: raw/2014/cbp2014_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14st.zip
 
-  raw_2015_st:
-    desc: CBP 2015 state file
+  raw_2014_co:
+    desc: CBP 2014 county file
     type: raw
-    path: raw/2015/cbp2015_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15st.zip
+    path: raw/2014/cbp2014_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14co.zip
+
+  raw_2014_msa:
+    desc: CBP 2014 metropolitan statistical area file
+    type: raw
+    path: raw/2014/cbp2014_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14msa.zip
+
+  raw_2014_zbp:
+    desc: CBP 2014 ZIP code detail file
+    type: raw
+    path: raw/2014/cbp2014_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/zbp14detail.zip
+
+  raw_2014_zbptot:
+    desc: CBP 2014 ZIP code totals file
+    type: raw
+    path: raw/2014/cbp2014_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/zbp14totals.zip
+
+  raw_2014_prc:
+    desc: CBP 2014 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2014/cbp2014_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14pr_ia_co.zip
+
+  raw_2014_prs:
+    desc: CBP 2014 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2014/cbp2014_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14pr_ia_st.zip
+
+  raw_2014_cd:
+    desc: CBP 2014 congressional district file
+    type: raw
+    path: raw/2014/cbp2014_cd.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2014/cbp14cd.zip
+
+  raw_2014_nes:
+    desc: CBP and NES combined report 2014
+    type: raw
+    path: raw/2014/cbp2014_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2014/historical-datasets/combine14_txt.zip
 
   raw_2015_us:
     desc: CBP 2015 U.S. file
@@ -1067,17 +1674,59 @@ data:
     path: raw/2015/cbp2015_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15us.zip
 
-  raw_2016_co:
-    desc: CBP 2016 county file
+  raw_2015_st:
+    desc: CBP 2015 state file
     type: raw
-    path: raw/2016/cbp2016_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16co.zip
+    path: raw/2015/cbp2015_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15st.zip
 
-  raw_2016_st:
-    desc: CBP 2016 state file
+  raw_2015_co:
+    desc: CBP 2015 county file
     type: raw
-    path: raw/2016/cbp2016_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16st.zip
+    path: raw/2015/cbp2015_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15co.zip
+
+  raw_2015_msa:
+    desc: CBP 2015 metropolitan statistical area file
+    type: raw
+    path: raw/2015/cbp2015_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15msa.zip
+
+  raw_2015_zbp:
+    desc: CBP 2015 ZIP code detail file
+    type: raw
+    path: raw/2015/cbp2015_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/zbp15detail.zip
+
+  raw_2015_zbptot:
+    desc: CBP 2015 ZIP code totals file
+    type: raw
+    path: raw/2015/cbp2015_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/zbp15totals.zip
+
+  raw_2015_prc:
+    desc: CBP 2015 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2015/cbp2015_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15pr_ia_co.zip
+
+  raw_2015_prs:
+    desc: CBP 2015 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2015/cbp2015_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15pr_ia_st.zip
+
+  raw_2015_cd:
+    desc: CBP 2015 congressional district file
+    type: raw
+    path: raw/2015/cbp2015_cd.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2015/cbp15cd.zip
+
+  raw_2015_nes:
+    desc: CBP and NES combined report 2015
+    type: raw
+    path: raw/2015/cbp2015_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2015/historical-datasets/combine15_txt.zip
 
   raw_2016_us:
     desc: CBP 2016 U.S. file
@@ -1085,17 +1734,59 @@ data:
     path: raw/2016/cbp2016_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16us.zip
 
-  raw_2017_co:
-    desc: CBP 2017 county file
+  raw_2016_st:
+    desc: CBP 2016 state file
     type: raw
-    path: raw/2017/cbp2017_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17co.zip
+    path: raw/2016/cbp2016_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16st.zip
 
-  raw_2017_st:
-    desc: CBP 2017 state file
+  raw_2016_co:
+    desc: CBP 2016 county file
     type: raw
-    path: raw/2017/cbp2017_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17st.zip
+    path: raw/2016/cbp2016_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16co.zip
+
+  raw_2016_msa:
+    desc: CBP 2016 metropolitan statistical area file
+    type: raw
+    path: raw/2016/cbp2016_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16msa.zip
+
+  raw_2016_zbp:
+    desc: CBP 2016 ZIP code detail file
+    type: raw
+    path: raw/2016/cbp2016_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/zbp16detail.zip
+
+  raw_2016_zbptot:
+    desc: CBP 2016 ZIP code totals file
+    type: raw
+    path: raw/2016/cbp2016_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/zbp16totals.zip
+
+  raw_2016_prc:
+    desc: CBP 2016 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2016/cbp2016_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16pr_ia_co.zip
+
+  raw_2016_prs:
+    desc: CBP 2016 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2016/cbp2016_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16pr_ia_st.zip
+
+  raw_2016_cd:
+    desc: CBP 2016 congressional district file
+    type: raw
+    path: raw/2016/cbp2016_cd.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2016/cbp16cd.zip
+
+  raw_2016_nes:
+    desc: CBP and NES combined report 2016
+    type: raw
+    path: raw/2016/cbp2016_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2016/historical-datasets/combine16_txt.zip
 
   raw_2017_us:
     desc: CBP 2017 U.S. file
@@ -1103,17 +1794,59 @@ data:
     path: raw/2017/cbp2017_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17us.zip
 
-  raw_2018_co:
-    desc: CBP 2018 county file
+  raw_2017_st:
+    desc: CBP 2017 state file
     type: raw
-    path: raw/2018/cbp2018_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18co.zip
+    path: raw/2017/cbp2017_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17st.zip
 
-  raw_2018_st:
-    desc: CBP 2018 state file
+  raw_2017_co:
+    desc: CBP 2017 county file
     type: raw
-    path: raw/2018/cbp2018_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18st.zip
+    path: raw/2017/cbp2017_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17co.zip
+
+  raw_2017_msa:
+    desc: CBP 2017 metropolitan statistical area file
+    type: raw
+    path: raw/2017/cbp2017_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17msa.zip
+
+  raw_2017_zbp:
+    desc: CBP 2017 ZIP code detail file
+    type: raw
+    path: raw/2017/cbp2017_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/zbp17detail.zip
+
+  raw_2017_zbptot:
+    desc: CBP 2017 ZIP code totals file
+    type: raw
+    path: raw/2017/cbp2017_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/zbp17totals.zip
+
+  raw_2017_prc:
+    desc: CBP 2017 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2017/cbp2017_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17pr_ia_co.zip
+
+  raw_2017_prs:
+    desc: CBP 2017 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2017/cbp2017_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17pr_ia_st.zip
+
+  raw_2017_csa:
+    desc: CBP 2017 combined statistical area file
+    type: raw
+    path: raw/2017/cbp2017_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2017/cbp17csa.zip
+
+  raw_2017_nes:
+    desc: CBP and NES combined report 2017
+    type: raw
+    path: raw/2017/cbp2017_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2017/historical-datasets/combine17_txt.zip
 
   raw_2018_us:
     desc: CBP 2018 U.S. file
@@ -1121,17 +1854,59 @@ data:
     path: raw/2018/cbp2018_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18us.zip
 
-  raw_2019_co:
-    desc: CBP 2019 county file
+  raw_2018_st:
+    desc: CBP 2018 state file
     type: raw
-    path: raw/2019/cbp2019_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19co.zip
+    path: raw/2018/cbp2018_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18st.zip
 
-  raw_2019_st:
-    desc: CBP 2019 state file
+  raw_2018_co:
+    desc: CBP 2018 county file
     type: raw
-    path: raw/2019/cbp2019_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19st.zip
+    path: raw/2018/cbp2018_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18co.zip
+
+  raw_2018_msa:
+    desc: CBP 2018 metropolitan statistical area file
+    type: raw
+    path: raw/2018/cbp2018_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18msa.zip
+
+  raw_2018_zbp:
+    desc: CBP 2018 ZIP code detail file
+    type: raw
+    path: raw/2018/cbp2018_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/zbp18detail.zip
+
+  raw_2018_zbptot:
+    desc: CBP 2018 ZIP code totals file
+    type: raw
+    path: raw/2018/cbp2018_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/zbp18totals.zip
+
+  raw_2018_prc:
+    desc: CBP 2018 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2018/cbp2018_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18pr_ia_co.zip
+
+  raw_2018_prs:
+    desc: CBP 2018 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2018/cbp2018_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18pr_ia_st.zip
+
+  raw_2018_csa:
+    desc: CBP 2018 combined statistical area file
+    type: raw
+    path: raw/2018/cbp2018_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2018/cbp18csa.zip
+
+  raw_2018_nes:
+    desc: CBP and NES combined report 2018
+    type: raw
+    path: raw/2018/cbp2018_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2018/historical-datasets/combine18_txt.zip
 
   raw_2019_us:
     desc: CBP 2019 U.S. file
@@ -1139,17 +1914,59 @@ data:
     path: raw/2019/cbp2019_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19us.zip
 
-  raw_2020_co:
-    desc: CBP 2020 county file
+  raw_2019_st:
+    desc: CBP 2019 state file
     type: raw
-    path: raw/2020/cbp2020_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20co.zip
+    path: raw/2019/cbp2019_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19st.zip
 
-  raw_2020_st:
-    desc: CBP 2020 state file
+  raw_2019_co:
+    desc: CBP 2019 county file
     type: raw
-    path: raw/2020/cbp2020_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20st.zip
+    path: raw/2019/cbp2019_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19co.zip
+
+  raw_2019_msa:
+    desc: CBP 2019 metropolitan statistical area file
+    type: raw
+    path: raw/2019/cbp2019_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19msa.zip
+
+  raw_2019_zbp:
+    desc: CBP 2019 ZIP code detail file
+    type: raw
+    path: raw/2019/cbp2019_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/zbp19detail.zip
+
+  raw_2019_zbptot:
+    desc: CBP 2019 ZIP code totals file
+    type: raw
+    path: raw/2019/cbp2019_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/zbp19totals.zip
+
+  raw_2019_prc:
+    desc: CBP 2019 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2019/cbp2019_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19pr_ia_co.zip
+
+  raw_2019_prs:
+    desc: CBP 2019 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2019/cbp2019_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19pr_ia_st.zip
+
+  raw_2019_csa:
+    desc: CBP 2019 combined statistical area file
+    type: raw
+    path: raw/2019/cbp2019_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2019/cbp19csa.zip
+
+  raw_2019_nes:
+    desc: CBP and NES combined report 2019
+    type: raw
+    path: raw/2019/cbp2019_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2019/historical-datasets/combine19_txt.zip
 
   raw_2020_us:
     desc: CBP 2020 U.S. file
@@ -1157,17 +1974,59 @@ data:
     path: raw/2020/cbp2020_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20us.zip
 
-  raw_2021_co:
-    desc: CBP 2021 county file
+  raw_2020_st:
+    desc: CBP 2020 state file
     type: raw
-    path: raw/2021/cbp2021_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21co.zip
+    path: raw/2020/cbp2020_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20st.zip
 
-  raw_2021_st:
-    desc: CBP 2021 state file
+  raw_2020_co:
+    desc: CBP 2020 county file
     type: raw
-    path: raw/2021/cbp2021_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21st.zip
+    path: raw/2020/cbp2020_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20co.zip
+
+  raw_2020_msa:
+    desc: CBP 2020 metropolitan statistical area file
+    type: raw
+    path: raw/2020/cbp2020_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20msa.zip
+
+  raw_2020_zbp:
+    desc: CBP 2020 ZIP code detail file
+    type: raw
+    path: raw/2020/cbp2020_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/zbp20detail.zip
+
+  raw_2020_zbptot:
+    desc: CBP 2020 ZIP code totals file
+    type: raw
+    path: raw/2020/cbp2020_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/zbp20totals.zip
+
+  raw_2020_prc:
+    desc: CBP 2020 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2020/cbp2020_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20pr_ia_co.zip
+
+  raw_2020_prs:
+    desc: CBP 2020 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2020/cbp2020_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20pr_ia_st.zip
+
+  raw_2020_csa:
+    desc: CBP 2020 combined statistical area file
+    type: raw
+    path: raw/2020/cbp2020_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2020/cbp20csa.zip
+
+  raw_2020_nes:
+    desc: CBP and NES combined report 2020
+    type: raw
+    path: raw/2020/cbp2020_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2020/historical-datasets/combine20_txt.zip
 
   raw_2021_us:
     desc: CBP 2021 U.S. file
@@ -1175,17 +2034,59 @@ data:
     path: raw/2021/cbp2021_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21us.zip
 
-  raw_2022_co:
-    desc: CBP 2022 county file
+  raw_2021_st:
+    desc: CBP 2021 state file
     type: raw
-    path: raw/2022/cbp2022_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22co.zip
+    path: raw/2021/cbp2021_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21st.zip
 
-  raw_2022_st:
-    desc: CBP 2022 state file
+  raw_2021_co:
+    desc: CBP 2021 county file
     type: raw
-    path: raw/2022/cbp2022_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22st.zip
+    path: raw/2021/cbp2021_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21co.zip
+
+  raw_2021_msa:
+    desc: CBP 2021 metropolitan statistical area file
+    type: raw
+    path: raw/2021/cbp2021_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21msa.zip
+
+  raw_2021_zbp:
+    desc: CBP 2021 ZIP code detail file
+    type: raw
+    path: raw/2021/cbp2021_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/zbp21detail.zip
+
+  raw_2021_zbptot:
+    desc: CBP 2021 ZIP code totals file
+    type: raw
+    path: raw/2021/cbp2021_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/zbp21totals.zip
+
+  raw_2021_prc:
+    desc: CBP 2021 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2021/cbp2021_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21pr_ia_co.zip
+
+  raw_2021_prs:
+    desc: CBP 2021 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2021/cbp2021_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21pr_ia_st.zip
+
+  raw_2021_csa:
+    desc: CBP 2021 combined statistical area file
+    type: raw
+    path: raw/2021/cbp2021_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2021/cbp21csa.zip
+
+  raw_2021_nes:
+    desc: CBP and NES combined report 2021
+    type: raw
+    path: raw/2021/cbp2021_nes.zip
+    url: https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/2021/historical-datasets/combine21_txt.zip
 
   raw_2022_us:
     desc: CBP 2022 U.S. file
@@ -1193,17 +2094,53 @@ data:
     path: raw/2022/cbp2022_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22us.zip
 
-  raw_2023_co:
-    desc: CBP 2023 county file
+  raw_2022_st:
+    desc: CBP 2022 state file
     type: raw
-    path: raw/2023/cbp2023_co.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip
+    path: raw/2022/cbp2022_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22st.zip
 
-  raw_2023_st:
-    desc: CBP 2023 state file
+  raw_2022_co:
+    desc: CBP 2022 county file
     type: raw
-    path: raw/2023/cbp2023_st.zip
-    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23st.zip
+    path: raw/2022/cbp2022_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22co.zip
+
+  raw_2022_msa:
+    desc: CBP 2022 metropolitan statistical area file
+    type: raw
+    path: raw/2022/cbp2022_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22msa.zip
+
+  raw_2022_zbp:
+    desc: CBP 2022 ZIP code detail file
+    type: raw
+    path: raw/2022/cbp2022_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/zbp22detail.zip
+
+  raw_2022_zbptot:
+    desc: CBP 2022 ZIP code totals file
+    type: raw
+    path: raw/2022/cbp2022_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/zbp22totals.zip
+
+  raw_2022_prc:
+    desc: CBP 2022 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2022/cbp2022_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22pr_ia_co.zip
+
+  raw_2022_prs:
+    desc: CBP 2022 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2022/cbp2022_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22pr_ia_st.zip
+
+  raw_2022_csa:
+    desc: CBP 2022 combined statistical area file
+    type: raw
+    path: raw/2022/cbp2022_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2022/cbp22csa.zip
 
   raw_2023_us:
     desc: CBP 2023 U.S. file
@@ -1211,7 +2148,99 @@ data:
     path: raw/2023/cbp2023_us.zip
     url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23us.zip
 
+  raw_2023_st:
+    desc: CBP 2023 state file
+    type: raw
+    path: raw/2023/cbp2023_st.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23st.zip
 
+  raw_2023_co:
+    desc: CBP 2023 county file
+    type: raw
+    path: raw/2023/cbp2023_co.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip
+
+  raw_2023_msa:
+    desc: CBP 2023 metropolitan statistical area file
+    type: raw
+    path: raw/2023/cbp2023_msa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23msa.zip
+
+  raw_2023_zbp:
+    desc: CBP 2023 ZIP code detail file
+    type: raw
+    path: raw/2023/cbp2023_zbp.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/zbp23detail.zip
+
+  raw_2023_zbptot:
+    desc: CBP 2023 ZIP code totals file
+    type: raw
+    path: raw/2023/cbp2023_zbptot.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/zbp23totals.zip
+
+  raw_2023_prc:
+    desc: CBP 2023 Puerto Rico and Island Areas county file
+    type: raw
+    path: raw/2023/cbp2023_prc.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23pr_ia_co.zip
+
+  raw_2023_prs:
+    desc: CBP 2023 Puerto Rico and Island Areas state file
+    type: raw
+    path: raw/2023/cbp2023_prs.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23pr_ia_st.zip
+
+  raw_2023_csa:
+    desc: CBP 2023 combined statistical area file
+    type: raw
+    path: raw/2023/cbp2023_csa.zip
+    url: https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23csa.zip
+
+
+  2007_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2008_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2009_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2010_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2011_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
 
   2012_us:
     mask: "{year}_{geo}"
@@ -1232,6 +2261,33 @@ data:
       <<: [*schema_core, *schema_st, *schema_lfo, *schema_size_n, *schema_size_eqa]
 
   2012_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2013_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2014_co:
+    mask: "{year}_{geo}"
+    desc: "CBP {year} county file"
+    type: table
+    path: "proc/{year}/cbp{year}_co.pq"
+    depends: "raw_{year}_co"
+    schema:
+      <<: [*schema_core, *schema_st, *schema_co, *schema_size_n, *schema_size_n1000]
+
+  2016_co:
     mask: "{year}_{geo}"
     desc: "CBP {year} county file"
     type: table

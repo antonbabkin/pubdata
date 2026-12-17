@@ -219,8 +219,88 @@ grepl("^  raw_", yaml_text[1])
 print(yaml_text[1])
 
 ```
+## Raw entries: other geographies and NES
+
+The same method as above, for the remaining geographies (MSA, ZIP code, Puerto Rico, congressional district, CSA) and the NES combined report.
+
+```{r}
+devtools::load_all()
+```
+
+```{r}
+length(ls("cbp", "^raw"))   # want 114
+```
+From 2008 the Puerto Rico files also cover the Island Areas, so the description says so. Paths use the `cbp` prefix for every file, so the ZIP code files become `cbp1994_zbp.zip`.
+
+```{r}
+other_entries <- inventory |>
+  inner_join(geo_lookup, by = "template") |>
+  filter(!geo %in% c("us", "st", "co")) |>
+  mutate(
+    ext   = tools::file_ext(file),
+    key   = str_c("raw_", year, "_", geo),
+    label = unname(geo_names[geo]),
+    label = case_when(
+      geo == "prc" & year >= 2008 ~ "Puerto Rico and Island Areas county",
+      geo == "prs" & year >= 2008 ~ "Puerto Rico and Island Areas state",
+      TRUE                        ~ label),
+    desc  = str_c("CBP ", year, " ", label, " file"),
+    path  = str_c("raw/", year, "/cbp", year, "_", geo, ".", ext)
+  ) |>
+  arrange(year, geo)
+
+nrow(other_entries)         # want 154
+table(other_entries$ext)    # want txt 10, zip 144
+```
+#NES entries
+The NES files live in the nonemployer-statistics folder, not in `inventory`, so their URLs come from the pattern verified for 2012-2021 (the file does not exist for 2011 or 2022)
+
+```{r}
+nes_entries <- tibble(year = 2012:2021) |>
+  mutate(
+    geo  = "nes",
+    key  = str_c("raw_", year, "_nes"),
+    desc = str_c("CBP and NES combined report ", year),
+    path = str_c("raw/", year, "/cbp", year, "_nes.zip"),
+    url  = str_c("https://www2.census.gov/programs-surveys/nonemployer-statistics/datasets/",
+                 year, "/historical-datasets/combine", substr(year, 3, 4), "_txt.zip")
+  )
+
+nrow(nes_entries)    # want 10
+nes_entries$url[4]   # the 2015 file: .../2015/historical-datasets/combine15_txt.zip
+
+```
+#Checking no entreis have the same key and match teh inventory 
+
+```{r}
+new_entries <- bind_rows(
+  other_entries |> select(year, geo, key, desc, path, url),
+  nes_entries   |> select(year, geo, key, desc, path, url)
+) |> arrange(year, geo)
+
+nrow(new_entries)                              # want 164
+anyDuplicated(new_entries$key)                 # want 0
+count(new_entries, geo)                        # msa 31, zbp 30, zbptot 30, prc 26, prs 26, cd 4, csa 7, nes 10
+table(tools::file_ext(new_entries$path))       # want txt 10, zip 154
+intersect(new_entries$key, ls("cbp", "^raw"))  # want character(0)
+
+```
 
 
+#YAML and parsing test 
+```{r}
+yaml_text2 <- str_c(
+  "  ", new_entries$key, ":\n",
+  "    desc: ", new_entries$desc, "\n",
+  "    type: raw\n",
+  "    path: ", new_entries$path, "\n",
+  "    url: ", new_entries$url, "\n"
+)
+
+tmp <- tempfile(fileext = ".yml")
+writeLines(c("data:", yaml_text2), tmp)
+length(read_yaml(tmp)$data)   # want 164
+```
 
 ## Column groups by year
 
@@ -286,4 +366,6 @@ table_entries <- function(years, geo, blocks) {
   )
 }
 ```
- 
+
+
+
