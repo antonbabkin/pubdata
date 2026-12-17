@@ -228,7 +228,7 @@ devtools::load_all()
 ```
 
 ```{r}
-length(ls("cbp", "^raw"))   # want 114
+length(ls("cbp", "^raw"))   # want 278
 ```
 From 2008 the Puerto Rico files also cover the Island Areas, so the description says so. Paths use the `cbp` prefix for every file, so the ZIP code files become `cbp1994_zbp.zip`.
 
@@ -500,6 +500,14 @@ cols_wide |>
   print(n = Inf, width = Inf)
 ```
 
+
+
+```{r}
+col_summary |>
+  filter(n_geo == 3, n_files < n_total) |>
+  print(n = Inf)
+```
+In the above table for exmaple empflage which is cokumn appaers in 96 files in 3 geogprhises county,state,us with the first year being 1986 and the last year being 2017. 
 ## Core columns
 
 A core column is in the header of every US, state and county file, 1986–2023 (114 files).
@@ -524,6 +532,8 @@ sum(col_summary$n_files) == nrow(cols_long)    # want TRUE
 core <- col_summary |> filter(n_files == n_total)
 core
 ```
+For example in order to interpret the row above: 
+The column name(ap-> cbp's annual payroll) was mentioned in 114 files which is every files across 38 years of 3 geogrpahies, nego tells you which geogrpahies for 3, and the first and lsat tells us which is the first year and which is the last year.
 
 Columns that are in all three geographies but not in every year. These are the renames, additions and removals from the six changes above.
 
@@ -532,6 +542,89 @@ col_summary |>
   filter(n_geo == 3, n_files < n_total) |>
   print(n = Inf)
 ```
+Finding the 80 names that only appear in some geogrpahies.
+```{r}
+col_summary |>
+  filter(n_geo < 3) |>
+  arrange(geos, first, column) |>
+  print(n = Inf)
+```
 
+```{r}
+col_summary |>
+  filter(n_geo < 3) |>
+  group_by(geos, first, last) |>
+  summarise(n = n(), columns = paste(column, collapse = ", "), .groups = "drop") |>
+  arrange(geos, first) |>
+  print(n = Inf, width = Inf)
+```
+Each row is a gorup of columnn names that appear in the same geogprhaies over the same eyar raneg.
 
+## ALL GEOGRPAHIES:
 
+The same header analysis to structure the table entires for all 278 raw files. 
+
+```{r}
+cols_all <- logger::with_log_threshold({
+  raw_all |>
+    select(year, geo, key) |>
+    mutate(column = map(key, possibly(hdr_cols, otherwise = NA_character_))) |>
+    unnest(column) |>
+    mutate(column = str_to_lower(column))
+}, threshold = logger::WARN)
+
+nrow(cols_all)
+```
+CHECKGING TO SEE IF IT WORKED: 
+```{r}
+cols_all |> filter(is.na(column)) |> distinct(geo, key)      # files that failed
+cols_all |> filter(str_length(column) > 25) |> distinct(geo, key)   # wrong delimiter
+anyDuplicated(cols_all[c("key", "column")])                  # want 0
+
+cols_all |>
+  group_by(geo) |>
+  summarise(files = n_distinct(key), first = min(year), last = max(year),
+            min_cols = min(table(key)), max_cols = max(table(key)))
+```
+##core columns per geography
+
+```{r}
+core_by_geo <- cols_all |>
+  filter(!is.na(column)) |>
+  group_by(geo) |> mutate(files_geo = n_distinct(key)) |>
+  group_by(geo, column) |>
+  summarise(n_files = n(), files_geo = first(files_geo),
+            first = min(year), last = max(year), .groups = "drop")
+
+core_by_geo |> filter(n_files == files_geo) |> count(geo)   # core size per geography
+```
+These are the columns that never change per geogprahy. 
+
+##core across gogrphaies
+
+```{r}
+n_geos <- n_distinct(cols_all$geo)
+
+core_all <- core_by_geo |>
+  filter(n_files == files_geo) |>
+  count(column) |>
+  filter(n == n_geos)
+
+core_all
+```
+
+Nothing is common acorss all geogorhies. 
+
+#Which geogprahies share columns: 
+
+```{r}
+cols_all |>
+  filter(!is.na(column)) |>
+  group_by(column) |>
+  summarise(geos = paste(sort(unique(geo)), collapse = ","),
+            first = min(year), last = max(year)) |>
+  count(geos, sort = TRUE) |>
+  print(n = Inf)
+```
+
+Geos tells us a set of geogprahies where a column name appears atleast oen and n tells hous how many diffent column names hsare that set. 
